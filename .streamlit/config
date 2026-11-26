@@ -1,0 +1,18 @@
+[theme]
+primaryColor = "#1F6FEB"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F6FA"
+textColor = "#1F2937"
+font = "sans serif"
+
+[server]
+# Limite d'importation (Mo), alignée sur utils/validation.py
+maxUploadSize = 200
+# Évite la surveillance des fichiers, coûteuse avec TensorFlow
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
+
+[logger]
+level = "info"
