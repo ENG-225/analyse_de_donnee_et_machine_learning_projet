@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+logs/
+.streamlit/secrets.toml
+modeles_deep/
+modeles_globaux/

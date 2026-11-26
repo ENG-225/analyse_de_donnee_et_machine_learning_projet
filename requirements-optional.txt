@@ -1,0 +1,5 @@
+# Dépendances facultatives : l'application fonctionne sans elles.
+# kaleido : export des graphiques en PNG (version figée, compatible avec Plotly 5.x).
+kaleido==0.2.1
+# shap : interprétation SHAP dans la page Machine Learning.
+shap>=0.45,<1
