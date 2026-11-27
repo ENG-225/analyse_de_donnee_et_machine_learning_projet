@@ -1,0 +1,15 @@
+/* Styles personnalisés de l'application */
+.block-container {
+    padding-top: 2rem;
+}
+
+div[data-testid="stMetric"] {
+    background-color: #F3F6FA;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    padding: 0.8rem 1rem;
+}
+
+h1, h2, h3 {
+    color: #1F2937;
+}
