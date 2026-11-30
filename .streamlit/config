@@ -1,7 +1,7 @@
 [theme]
 primaryColor = "#1F6FEB"
 backgroundColor = "#FFFFFF"
-secondaryBackgroundColor = "#F3F6FA"
+secondaryBackgroundColor = "#F5F7FB"
 textColor = "#1F2937"
 font = "sans serif"
 
@@ -10,6 +10,10 @@ font = "sans serif"
 maxUploadSize = 200
 # Évite la surveillance des fichiers, coûteuse avec TensorFlow
 fileWatcherType = "none"
+
+[client]
+# Barre d'outils réduite : masque le bouton « Deploy » et le menu technique
+toolbarMode = "minimal"
 
 [browser]
 gatherUsageStats = false
